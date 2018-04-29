@@ -3,3 +3,6 @@ Added a function to control lidar power enable pin via cli. Trying to isolate th
 
 ## 2018-04-25
 The problem with I2C read, I suspect thats because the pic resets when there is a power overload causing I2C failure.
+
+## 2018-04-28
+More updates on the I2C failures. It appears the bus is overloaded; if the data_monitor is stopped, then the errors reduce. At this point it does not seem to be related to power.
